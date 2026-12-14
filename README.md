@@ -1,5 +1,5 @@
 <!-- animated banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ugyen%20Samdrup%20Tshering&fontColor=ffffff&fontSize=42&fontAlignY=38&animation=fadeIn&desc=Fractional%20Calculus%20%C2%B7%20Lean%204%20%C2%B7%20Quant%20%C2%B7%20ML%2FDL%20%C2%B7%20Blockchain&descAlignY=60&descSize=16" alt="banner"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=160&section=header&fontColor=ffffff&animation=fadeIn&desc=Fractional%20Calculus%20%C2%B7%20Lean%204%20%C2%B7%20Quant%20%C2%B7%20ML%2FDL%20%C2%B7%20Blockchain&descAlignY=50&descSize=22" alt="banner"/>
 
 <!-- typing animation -->
 <p align="center">
