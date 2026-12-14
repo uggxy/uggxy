@@ -23,6 +23,10 @@
   <img src="https://skillicons.dev/icons?i=py,git,github,vscode&theme=dark" alt="tools"/>
 </p>
 
+<p align="center">
+  <img src="fire.svg" width="360" alt="animated fire"/>
+</p>
+
 ## GitHub stats
 
 <p>
