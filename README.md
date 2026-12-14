@@ -1,6 +1,6 @@
 # Ugyen Samdrup Tshering
 
-Applied econometrics and quantitative finance, with a focus on forecasting, risk and household welfare. I work in Python and write reproducible research code.
+Quantitative finance, fractional differential equations, Lean 4, machine learning and blockchain. I work in Python and write reproducible research code.
 
 ## Research
 
@@ -9,7 +9,11 @@ Applied econometrics and quantitative finance, with a focus on forecasting, risk
 
 ## Interests
 
-Volatility modelling · Value-at-Risk and Expected Shortfall · portfolio construction · poverty measurement and social-protection targeting · reproducible research
+- Quantitative finance: volatility, risk and portfolio construction
+- Fractional differential equations and long-memory processes
+- Lean 4 and formal verification
+- Machine learning and deep learning
+- Blockchain
 
 ## Tools
 
